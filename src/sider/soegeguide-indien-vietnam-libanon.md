@@ -9,7 +9,7 @@ review_dato: ""
 permalink: /viden/soegeguide-indien-vietnam-libanon/
 ---
 
-**Sidst opdateret:** 27. november 2026
+**Sidst opdateret:** 28. november 2026
 
 > Reglerne og mulighederne er meget forskellige fra land til land, og de ændrer sig. Tjek altid de officielle sider, og brug gerne den gratis juridiske rådgivning, før du går i gang.
 
@@ -57,7 +57,7 @@ permalink: /viden/soegeguide-indien-vietnam-libanon/
 - [DR: Det store adoptionstyveri – Davids jagt på sandheden](https://www.dr.dk/drtv/episode/det-store-adoptionstyveri_-davids-jagt-paa-sandheden_434281)
 - [TV 2: De danske børn fra Indien](https://play.tv2.dk/programmer/dokumentar/serier/de-danske-boern-fra-indien)
 - [Politiken: Ny skandale i Indien rammer hundreder af danske adoptioner](https://politiken.dk/danmark/art5504709/Ny-skandale-i-Indien-rammer-hundreder-af-danske-adoptioner) (kræver abonnement)
-- DR: *A Baby Business* (dokumentar, 2004) om handel med børn til adoption fra Indien til Danmark
+- [DR: *A Baby Business* (dokumentar, 2004, engelsk version på YouTube)](https://www.youtube.com/watch?v=jGEXREAccg8) om handel med børn til adoption fra Indien til Danmark
 - [Abraham, Bitter & Kesselring (red.): Mother Unknown. Adoption of Children from India in the Swiss Cantons of Zurich and Thurgau, 1973–2002 (Chronos 2025, gratis e-bog, engelsk)](https://doi.org/10.33057/chronos.1809)
 - [Against Child Trafficking: Review of the Swiss Study "Mother Unknown" (2026, engelsk)](https://www.againstchildtrafficking.org/review-swiss-study-mother-unknown/)
 - [Against Child Trafficking: database over adoption og børnehandel (engelsk)](https://database.againstchildtrafficking.org)
