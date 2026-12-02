@@ -1,0 +1,53 @@
+---
+layout: base.njk
+permalink: /adoption-i-medierne/
+title: Adoption i medierne
+description: Dagligt opdateret liste over nyheder, artikler og arrangementer om transnational adoption fra Danmark og resten af verden, med links til kilderne.
+---
+{%- set m = medier -%}
+{%- set idag = byggedato | iso_dato -%}
+<div class="page-head"><div class="wrap">
+  <p class="eyebrow">Nyheder</p>
+  <h1>Adoption i medierne</h1>
+  <p class="lead">{{ m.intro }}</p>
+  <p class="muted">Sidst opdateret: {{ m.opdateret | dato }}</p>
+</div></div>
+<section>
+  <div class="wrap md">
+    {%- set events = [] -%}{%- set andre = [] -%}
+    {%- for p in m.poster -%}
+      {%- if p.type == "Arrangement" and p.event_dato and p.event_dato >= idag -%}{%- set events = (events.push(p), events) -%}
+      {%- elif p.type != "Arrangement" -%}{%- set andre = (andre.push(p), andre) -%}{%- endif -%}
+    {%- endfor -%}
+    {% if events | length %}
+    <h2>Kommende arrangementer</h2>
+    <ul class="md-liste">
+      {% for p in events | sort(false, false, "event_dato") %}<li class="md-post">
+        <span class="md-type event">{{ p.event_dato | dato }}{% if p.sted %} · {{ p.sted }}{% endif %}</span>
+        <a href="{{ p.link }}" target="_blank" rel="noopener">{{ p.titel }}</a>
+        <span class="md-kilde">{{ p.kilde }}{% if p.sprog and p.sprog != "da" %} · på {{ "engelsk" if p.sprog == "en" else p.sprog }}{% endif %}</span>
+        {% if p.resume %}<p>{{ p.resume }}</p>{% endif %}
+      </li>{% endfor %}
+    </ul>
+    {% endif %}
+    <h2>Nyheder og artikler</h2>
+    {% if andre | length %}
+    {%- set dage = andre | groupby("dato") -%}
+    {% for dato, liste in dage %}{% if loop.index <= 45 %}
+    <h3 class="md-dato">{{ dato | dato }}</h3>
+    <ul class="md-liste">
+      {% for p in liste %}<li class="md-post">
+        <span class="md-type">{{ p.type }}</span>
+        <a href="{{ p.link }}" target="_blank" rel="noopener">{{ p.titel }}</a>
+        <span class="md-kilde">{{ p.kilde }}{% if p.sprog and p.sprog != "da" %} · på {{ "engelsk" if p.sprog == "en" else p.sprog }}{% endif %}</span>
+        {% if p.resume %}<p>{{ p.resume }}</p>{% endif %}
+      </li>{% endfor %}
+    </ul>
+    {% endif %}{% endfor %}
+    {% else %}<p>Listen bliver fyldt op fra i morgen tidlig.</p>{% endif %}
+    <div class="md-bund">
+      <p>Har du set noget, der bør med, eller er der et link, der ikke hører hjemme her? Skriv til <a href="mailto:bestyrelse@rcfa.dk">bestyrelse@rcfa.dk</a>.</p>
+      <p><a href="/nyheder/">Nyt fra RCA</a> · <a href="/viden/">Viden om adoption</a></p>
+    </div>
+  </div>
+</section>

@@ -28,6 +28,7 @@ export default function (cfg) {
   cfg.addFilter("striptags", (s) => String(s || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
 
   cfg.addGlobalData("byggedato", () => new Date());
+  cfg.addFilter("iso_dato", (d) => new Date(d).toISOString().slice(0, 10));
   cfg.addFilter("tema_kilder", (t) => (t && t.grupper || []).flatMap((g) => g.kilder || []));
   cfg.addFilter("kilde_citater", (kilder) => (kilder || []).map((k) => {
     const typ = { "Fagfællebedømt forskning": "ScholarlyArticle", "Ph.d.-afhandling": "Thesis", "Forskningsrapport": "Report", "Officiel undersøgelse": "Report", "Journalistik": "NewsArticle" }[k.kildetype] || "CreativeWork";

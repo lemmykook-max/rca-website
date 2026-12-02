@@ -270,6 +270,28 @@ collections:
               - { label: "Fremhæv med terracotta-ikon", name: "fremhaev", widget: "boolean", default: false }
           - { label: "Note nederst", name: "note", widget: "text", required: false }
 
+      - label: "Adoption i medierne"
+        name: "medier"
+        file: "src/_data/medier.json"
+        description: "Fyldes automatisk hver morgen. Slet en post her, hvis den ikke hører hjemme på listen."
+        fields:
+          - { label: "Sidst opdateret", name: "opdateret", widget: "datetime", format: "YYYY-MM-DD", date_format: "D. MMMM YYYY", time_format: false }
+          - { label: "Indledning", name: "intro", widget: "text" }
+          - label: "Poster"
+            name: "poster"
+            widget: "list"
+            summary: "{{fields.dato}} · {{fields.titel}}"
+            fields:
+              - { label: "Fundet dato", name: "dato", widget: "datetime", format: "YYYY-MM-DD", date_format: "D. MMMM YYYY", time_format: false }
+              - { label: "Type", name: "type", widget: "select", options: ["Nyhed", "Artikel", "Forskning", "Arrangement"] }
+              - { label: "Titel", name: "titel", widget: "string" }
+              - { label: "Kilde (medie/organisation)", name: "kilde", widget: "string" }
+              - { label: "Link", name: "link", widget: "string" }
+              - { label: "Sprog", name: "sprog", widget: "select", options: ["da", "en"], default: "da" }
+              - { label: "Kort resumé med egne ord", name: "resume", widget: "text", required: false }
+              - { label: "Dato for arrangementet", name: "event_dato", widget: "datetime", format: "YYYY-MM-DD", date_format: "D. MMMM YYYY", time_format: false, required: false }
+              - { label: "Sted", name: "sted", widget: "string", required: false }
+
       - label: "Viden"
         name: "viden"
         file: "src/_data/viden.json"

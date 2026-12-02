@@ -13,6 +13,7 @@ Kontakt: {{ site.email }}
 ## Viden om adoption
 
 - [Viden om adoption]({{ site.url }}/viden/): {{ viden.intro }}
+- [Adoption i medierne]({{ site.url }}/adoption-i-medierne/): Dagligt opdateret liste over nyheder, artikler og arrangementer om transnational adoption med links til kilderne.
 {%- for t in viden.temaer %}{% if t.klar %}
 - [{{ t.titel }}]({{ site.url }}/viden/{{ t.id }}/): {{ t.kort }} Forskningstema med {{ (t | tema_kilder) | length }} kilder, hver mærket med kildetype.
 {%- endif %}{% endfor %}
