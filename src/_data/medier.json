@@ -1,5 +1,15 @@
 {
-  "opdateret": "2026-12-04",
+  "opdateret": "2026-12-05",
   "intro": "Nyheder, artikler og arrangementer om transnational adoption fra Danmark og resten af verden. Listen samles automatisk hver morgen ud fra faste regler og bliver ikke gennemgået af bestyrelsen, før den udgives. RCA står ikke bag indholdet hos de medier og organisationer, vi linker til.",
-  "poster": []
+  "poster": [
+    {
+      "dato": "2026-12-05",
+      "type": "Nyhed",
+      "titel": "Does unwed mother’s right to privacy outweigh adoptee’s quest to discover roots? What Delhi HC said",
+      "kilde": "ThePrint",
+      "link": "https://theprint.in/judiciary/does-unwed-mothers-right-to-privacy-outweigh-adoptees-quest-to-discover-roots-what-delhi-hc-said/3118039/",
+      "sprog": "en",
+      "resume": "Højesteretten i Delhi har afgjort, at en kvinde født i Indien og adopteret til Nederlandene ikke kan få oplyst sin biologiske mors identitet uden morens samtykke. Retten pålægger i stedet den indiske adoptionsmyndighed CARA at udlevere en rapport med ikke-identificerende baggrundsoplysninger."
+    }
+  ]
 }
