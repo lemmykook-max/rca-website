@@ -20,12 +20,12 @@
     {
       "dato": "7. december",
       "tekst": "Frist for høringssvar.",
-      "status": "nu"
+      "status": "faerdig"
     },
     {
       "dato": "7.–11. december",
       "tekst": "Bestyrelsen gennemgår høringssvarene og laver det endelige forslag.",
-      "status": "kommende"
+      "status": "nu"
     },
     {
       "dato": "Senest 18. december",
@@ -44,7 +44,7 @@
     }
   ],
   "hoering": {
-    "aaben": true,
+    "aaben": false,
     "overskrift": "Giv dit høringssvar",
     "frist": "7. december 2026",
     "tekst": "Læs de reviderede vedtægter og oversigten over ændringerne. Skriv derefter, hvad du er enig eller uenig i, eller hvad du savner. Du kan sende flere svar.",
