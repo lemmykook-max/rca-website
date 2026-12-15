@@ -3,6 +3,7 @@
 <html lang="da">
 <head>
 <meta charset="utf-8">
+<script>if(/(invite|recovery|confirmation)_token=/.test(location.hash))location.replace('/admin/'+location.hash);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {%- set sidetitel -%}{% if title %}{{ title }} · {{ site.undertitel }}{% else %}{{ site.seo_titel or site.navn }}{% endif %}{%- endset -%}
 {%- set beskrivelse = description or summary or site.seo_beskrivelse or site.footer_tekst -%}

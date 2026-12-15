@@ -14,19 +14,19 @@ Tekster og dokumenter redigeres på **https://rcfa.dk/admin**.
 3. **Forbind Netlify til GitHub**
    - I Netlify: åbn projektet `rca-website` → projektets konfiguration → Build & deploy → **Link repository** → GitHub → vælg `rca-website`.
    - Byggeindstillingerne læses fra `netlify.toml`, så I skal ikke udfylde noget.
-4. **Login til redigeringsværktøjet**
-   - På GitHub: Settings → Developer settings → OAuth Apps → **New OAuth App**.
-     - Homepage URL: `https://rcfa.dk`
-     - Authorization callback URL: `https://api.netlify.com/auth/done`
-   - Kopiér Client ID, og lav en Client secret.
-   - I Netlify: projektets konfiguration → Access & security → **OAuth** → Install provider → GitHub → indsæt Client ID og secret.
-5. **Giv Lena adgang**
-   - Lena opretter en gratis GitHub-konto.
-   - På repository'et: Settings → Collaborators → **Add people** → Lenas brugernavn (skriveadgang).
+4. **Login til redigeringsværktøjet (Netlify Identity)**
+   - I Netlify: projektet → **Identity** → **Registration** → vælg **Invite only**.
+   - Identity → **Services** → **Git Gateway** → **Enable** (godkend adgang til GitHub).
+   - Redaktører skal ikke have en GitHub-konto. Ændringerne gemmes i GitHub via Git Gateway.
+5. **Invitér redaktører**
+   - Identity → **Users** → **Invite users** → skriv e-mailadressen.
+   - Redaktøren får en mail, klikker på linket og vælger en adgangskode. Linket sender automatisk videre til /admin.
+   - Glemt adgangskode: klik "Forgot password?" på login-siden.
+   - Fjern en redaktør: Identity → Users → vælg personen → **Delete user**.
 
 ## Sådan redigerer man
 
-1. Gå til **https://rcfa.dk/admin** og log ind med GitHub.
+1. Gå til **https://rcfa.dk/admin** og log ind med din e-mail og adgangskode.
 2. Vælg det, du vil rette:
    - **Nyheder** – opret en ny nyhed med "+ nyhed". De 3 nyeste vises på forsiden.
    - **Tekstsider** – sider med fri tekst, fx referater. Start et afsnit med `>` for at vise det som en fremhævet beslutning.

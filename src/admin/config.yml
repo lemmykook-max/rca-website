@@ -1,7 +1,6 @@
 # Opsætning af redigeringsværktøjet (Decap CMS) for RCA's hjemmeside.
 backend:
-  name: github
-  repo: lemmykook-max/rca-website
+  name: git-gateway
   branch: main
   commit_messages:
     create: "Opret {{collection}} “{{slug}}”"
