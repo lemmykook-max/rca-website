@@ -44,13 +44,13 @@ description: Høring over RCA's reviderede vedtægter og tilmelding til den ekst
         {% if e.hoering.aaben %}
         <p>{{ e.hoering.tekst }}</p>
         <p><strong>Frist: {{ e.hoering.frist }}</strong></p>
+        {% else %}
+        <p>{{ e.hoering.lukket_tekst }}</p>
+        {% endif %}
         <div class="grid" style="gap:12px;margin-top:20px">
           {% for x in e.hoering.dokumenter %}<div class="card doc" style="padding:16px 18px"><div class="icon"><svg><use href="#i-file"/></svg></div><div><strong>{{ x.titel }}</strong></div>{% if x.fil %}<a class="btn ghost" href="{{ x.fil }}"{% if x.fil.endsWith(".pdf") %} download{% endif %}>{% if x.fil.endsWith(".pdf") %}Hent PDF{% else %}Læs{% endif %}</a>{% else %}<span class="soon">{{ x.status or "Kommer snart" }}</span>{% endif %}</div>
           {% endfor %}
         </div>
-        {% else %}
-        <p>{{ e.hoering.lukket_tekst }}</p>
-        {% endif %}
       </div>
       {% if e.hoering.aaben %}
       <form class="card rca-form" name="hoeringssvar" method="POST" action="/tak-for-dit-hoeringssvar/" data-netlify="true" netlify-honeypot="bot-felt">

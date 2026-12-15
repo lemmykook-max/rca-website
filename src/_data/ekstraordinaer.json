@@ -1,10 +1,10 @@
 {
   "eyebrow": "Ekstraordinær generalforsamling",
-  "overskrift": "Vedtægterne i høring og ekstraordinær generalforsamling",
-  "intro": "På den stiftende generalforsamling blev vedtægterne godkendt foreløbigt. Nu kan alle medlemmer kommentere de reviderede vedtægter, før de vedtages endeligt på en ekstraordinær generalforsamling.",
-  "dato": "Lørdag den 9. januar 2027 (foreløbig dato)",
-  "tid": "Tidspunkt følger",
-  "sted": "Sted følger · og online via Google Meet",
+  "overskrift": "Ekstraordinær generalforsamling lørdag 9. januar 2027",
+  "intro": "På den stiftende generalforsamling blev vedtægterne godkendt foreløbigt. Medlemmerne har givet høringssvar, og bestyrelsen har lavet sit endelige forslag. Nu vedtager vi vedtægterne endeligt på en ekstraordinær generalforsamling.",
+  "dato": "Lørdag den 9. januar 2027",
+  "tid": "Kl. 11.00–12.00",
+  "sted": "Online via Google Meet",
   "koreplan_overskrift": "Køreplan",
   "koreplan": [
     {
@@ -23,18 +23,23 @@
       "status": "faerdig"
     },
     {
-      "dato": "7.–11. december",
-      "tekst": "Bestyrelsen gennemgår høringssvarene og laver det endelige forslag.",
+      "dato": "14.–18. december",
+      "tekst": "Bestyrelsen behandler høringssvarene og godkender det endelige forslag.",
+      "status": "faerdig"
+    },
+    {
+      "dato": "[UDSENDELSESDATO]",
+      "tekst": "Indkaldelse sendes pr. e-mail med dagsorden, bestyrelsens endelige forslag og regler for digital deltagelse. Tilmeldingen åbner.",
+      "status": "faerdig"
+    },
+    {
+      "dato": "6. januar 2027",
+      "tekst": "Frist for tilmelding.",
       "status": "nu"
     },
     {
-      "dato": "Senest 18. december",
-      "tekst": "Indkaldelse sendes pr. e-mail med dagsorden, endelige vedtægter, regler for digital deltagelse og afstemning samt link til tilmelding.",
-      "status": "kommende"
-    },
-    {
       "dato": "9. januar 2027",
-      "tekst": "Ekstraordinær generalforsamling (foreløbig dato).",
+      "tekst": "Ekstraordinær generalforsamling kl. 11–12, online.",
       "status": "kommende"
     },
     {
@@ -45,10 +50,15 @@
   ],
   "hoering": {
     "aaben": false,
-    "overskrift": "Giv dit høringssvar",
+    "overskrift": "Høringen er slut – her er forslaget",
     "frist": "7. december 2026",
     "tekst": "Læs de reviderede vedtægter og oversigten over ændringerne. Skriv derefter, hvad du er enig eller uenig i, eller hvad du savner. Du kan sende flere svar.",
     "dokumenter": [
+      {
+        "titel": "Bestyrelsens endelige forslag til vedtægter (til afstemning 9. januar)",
+        "fil": "/files/vedtaegter-rca-endeligt-forslag-2027-01-09.pdf",
+        "status": ""
+      },
       {
         "titel": "Reviderede vedtægter (høringsudkast)",
         "fil": "/files/vedtaegter-rca-hoeringsudkast-2026-11-23.pdf",
@@ -65,15 +75,15 @@
         "status": ""
       }
     ],
-    "lukket_tekst": "Høringen er lukket. Tak for alle svar – bestyrelsen arbejder nu på det endelige forslag."
+    "lukket_tekst": "Høringen er lukket. Tak for alle svar! Bestyrelsens endelige forslag ligger nedenfor, og vi stemmer om det på den ekstraordinære generalforsamling 9. januar."
   },
   "tilmelding": {
-    "aaben": false,
+    "aaben": true,
     "overskrift": "Tilmelding",
     "tekst": "Tilmeld dig, så vi ved, hvem der kommer i lokalet og online, og så vi har styr på stemmeretten på dagen.",
     "link": "https://docs.google.com/forms/d/e/1FAIpQLScY3Yb8Wiuf2JNe96O9EvGTHG1Ha6-wtRCFZZ13zVDe8RCU1A/viewform",
     "knap_tekst": "Tilmeld dig generalforsamlingen",
-    "frist": "3 dage før generalforsamlingen",
+    "frist": "Onsdag den 6. januar 2027",
     "lukket_tekst": "Tilmeldingen åbner, når indkaldelsen sendes ud – senest 18. december."
   },
   "digital_overskrift": "Sådan deltager du online",

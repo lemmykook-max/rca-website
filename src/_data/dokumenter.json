@@ -4,12 +4,20 @@
   "intro": "Her finder du referatet og materialet fra den stiftende generalforsamling.",
   "dokumenter": [
     {
+      "titel": "Bestyrelsens endelige forslag til vedtægter",
+      "beskrivelse": "Til afstemning på den ekstraordinære generalforsamling lørdag den 9. januar 2027.",
+      "side": "/ekstraordinaer-generalforsamling",
+      "fil": "/files/vedtaegter-rca-endeligt-forslag-2027-01-09.pdf",
+      "status": "",
+      "fremhaev": true
+    },
+    {
       "titel": "Vedtægter i høring (23. november 2026)",
       "beskrivelse": "Bestyrelsens forslag til reviderede vedtægter. Høringsfrist 7. december 2026.",
       "side": "/ekstraordinaer-generalforsamling",
       "fil": "/files/vedtaegter-rca-hoeringsudkast-2026-11-23.pdf",
       "status": "",
-      "fremhaev": true
+      "fremhaev": false
     },
     {
       "titel": "Oversigt over ændringer i vedtægterne",
