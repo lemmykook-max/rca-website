@@ -1,6 +1,6 @@
 ---
 title: Indkaldelse til ekstraordinær generalforsamling 9. januar
-date: 2026-12-21
+date: 2026-12-18
 summary: Bestyrelsens endelige forslag til vedtægter er klar. Vi stemmer om det online lørdag den 9. januar 2027 kl. 11–12. Tilmeld dig senest 6. januar.
 ---
 Tak for alle høringssvar! Bestyrelsen har læst dem grundigt og skrevet mange af forslagene ind. Nu er det endelige forslag til vedtægterne klar.
