@@ -4,7 +4,7 @@
   "intro": "På den stiftende generalforsamling blev vedtægterne godkendt foreløbigt. Medlemmerne har givet høringssvar, og bestyrelsen har lavet sit endelige forslag. Nu vedtager vi vedtægterne endeligt på en ekstraordinær generalforsamling.",
   "dato": "Lørdag den 9. januar 2027",
   "tid": "Kl. 11.00–12.00",
-  "sted": "Online via Google Meet",
+  "sted": "Kun online via Google Meet",
   "koreplan_overskrift": "Køreplan",
   "koreplan": [
     {
@@ -80,7 +80,7 @@
   "tilmelding": {
     "aaben": true,
     "overskrift": "Tilmelding",
-    "tekst": "Tilmeld dig, så vi ved, hvem der kommer i lokalet og online, og så vi har styr på stemmeretten på dagen.",
+    "tekst": "Tilmeld dig, så vi ved, hvem der deltager, og har styr på stemmeretten på dagen. Generalforsamlingen foregår kun online.",
     "link": "https://docs.google.com/forms/d/e/1FAIpQLScY3Yb8Wiuf2JNe96O9EvGTHG1Ha6-wtRCFZZ13zVDe8RCU1A/viewform",
     "knap_tekst": "Tilmeld dig generalforsamlingen",
     "frist": "Onsdag den 6. januar 2027",
