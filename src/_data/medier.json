@@ -1,7 +1,16 @@
 {
-  "opdateret": "2026-12-18",
+  "opdateret": "2026-12-19",
   "intro": "Nyheder, artikler og arrangementer om transnational adoption fra Danmark og resten af verden. Listen samles automatisk hver morgen ud fra faste regler og bliver ikke gennemgået af bestyrelsen, før den udgives. RCA står ikke bag indholdet hos de medier og organisationer, vi linker til.",
   "poster": [
+    {
+      "dato": "2026-12-19",
+      "type": "Nyhed",
+      "titel": "The Government's decision will contribute to the prevention of possible abuses and corruption risks within the framework of intercountry adoption",
+      "kilde": "Noyan Tapan (Armenien)",
+      "link": "https://www.nt.am/en/news/365178",
+      "sprog": "en",
+      "resume": "Armeniens regering har vedtaget nye regler for, hvordan udenlandske organisationer får tilladelse til at formidle internationale adoptioner i landet. Formålet er at styrke tilsynet og mindske risikoen for misbrug og korruption i overensstemmelse med Haag-konventionen."
+    },
     {
       "dato": "2026-12-18",
       "type": "Nyhed",
