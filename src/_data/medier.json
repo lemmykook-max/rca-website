@@ -1,7 +1,16 @@
 {
-  "opdateret": "2026-12-21",
+  "opdateret": "2026-12-22",
   "intro": "Nyheder, artikler og arrangementer om transnational adoption fra Danmark og resten af verden. Listen samles automatisk hver morgen ud fra faste regler og bliver ikke gennemgået af bestyrelsen, før den udgives. RCA står ikke bag indholdet hos de medier og organisationer, vi linker til.",
   "poster": [
+    {
+      "dato": "2026-12-22",
+      "type": "Artikel",
+      "titel": "Mobile native launches hit iHeart podcast ‘Adopted: The International Industry of Belonging’",
+      "kilde": "FOX10 News",
+      "link": "https://www.fox10tv.com/2026/12/21/mobile-native-launches-hit-iheart-podcast-adopted-international-industry-belonging/",
+      "sprog": "en",
+      "resume": "En amerikansk journalist, der selv er adopteret fra Indien, har lavet en dokumentarisk podcastserie i ni afsnit om international adoption. Serien bygger på flere års research i blandt andet forfalskede papirer og den økonomi, der har drevet adoptioner over landegrænser."
+    },
     {
       "dato": "2026-12-19",
       "type": "Nyhed",
