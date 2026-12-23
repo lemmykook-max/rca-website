@@ -1,7 +1,16 @@
 {
-  "opdateret": "2026-12-22",
+  "opdateret": "2026-12-23",
   "intro": "Nyheder, artikler og arrangementer om transnational adoption fra Danmark og resten af verden. Listen samles automatisk hver morgen ud fra faste regler og bliver ikke gennemgået af bestyrelsen, før den udgives. RCA står ikke bag indholdet hos de medier og organisationer, vi linker til.",
   "poster": [
+    {
+      "dato": "2026-12-23",
+      "type": "Nyhed",
+      "titel": "Korean adoptee goes on hunger strike to protest delayed UN visit to Korea",
+      "kilde": "The Korea Times",
+      "link": "https://www.koreatimes.co.kr/southkorea/society/20261223/korean-adoptee-goes-on-hunger-strike-to-protest-delayed-un-visit-to-korea",
+      "sprog": "en",
+      "resume": "Sydkorea har udskudt et besøg fra FN's arbejdsgruppe om tvungne forsvindinger fra 2027 til 2030. Besøget skulle blandt andet se på sager om internationale adoptioner, og en adopteret protesterer nu mod udsættelsen."
+    },
     {
       "dato": "2026-12-22",
       "type": "Artikel",
