@@ -1,7 +1,16 @@
 {
-  "opdateret": "2026-12-31",
+  "opdateret": "2027-01-01",
   "intro": "Nyheder, artikler og arrangementer om transnational adoption fra Danmark og resten af verden. Listen samles automatisk hver morgen ud fra faste regler og bliver ikke gennemgået af bestyrelsen, før den udgives. RCA står ikke bag indholdet hos de medier og organisationer, vi linker til.",
   "poster": [
+    {
+      "dato": "2027-01-01",
+      "type": "Artikel",
+      "titel": "After 50 years of questioning, adoptee artist finds family who never stopped searching",
+      "kilde": "The Korea Herald",
+      "link": "https://www.koreaherald.com/article/10985139",
+      "sprog": "en",
+      "resume": "Portræt af en koreansk-amerikansk billedhugger, der blev adopteret fra et børnehjem i Gwangju i 1975 og fandt sin biologiske mor via en DNA-test i 2025. Artiklen beskriver, hvordan genforeningen har præget hendes kunst."
+    },
     {
       "dato": "2026-12-29",
       "type": "Nyhed",
